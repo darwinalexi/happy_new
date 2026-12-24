@@ -68,7 +68,7 @@ export default function Propositos() {
         <h2 className="text-2xl text-orange-400 metal-mania-regular uppercase mb-4">
           Mis propósitos para el 2027
         </h2>
-          <form onSubmit={agregarProposito} className="flex gap-2 mb-5">
+          <form onSubmit={agregarProposito} className="flex sm: flex-col md:flex-row gap-2 mb-5">
           <input
             type="text"
             value={nuevoProposito}
