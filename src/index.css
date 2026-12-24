@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+.metal-mania-regular {
+  font-family: "Metal Mania", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.metal-mani-regular {
+  font-family: "Montserrat", system-ui;
+  font-weight: 700;
+  font-style: normal;
+}
+
